@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:x_o_game/homescreen.dart';
 import 'package:x_o_game/welcome_item.dart';
 
 class WelcomeScreen extends StatelessWidget {
